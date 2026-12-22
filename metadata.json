@@ -1,0 +1,6 @@
+{
+  "name": "Chemical Billing Module",
+  "description": "Desktop wireframe and interactive billing dashboard for O&M chemical consumption, FIFO rate comparison, daily dosing logs, HO/PIU checklists, and multi-format exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
